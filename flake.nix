@@ -3,13 +3,7 @@
 
   inputs = {
     nixpkgs.url = "github:NixOs/nixpkgs/release-25.11";
-
-    claude-code-nix.url = "github:sadjow/claude-code-nix";
-
-    claude-skills = {
-      url = "github:mattpocock/skills";
-      flake = false;
-    };
+    nixpkgs-unstable.url = "github:NixOS/nixpkgs/nixos-unstable";
 
     # disko.url = "github:nix-community/disko";
     # disko.inputs.nixpkgs.follows = "nixpkgs";
@@ -64,7 +58,6 @@
             ./modules/gnome
             ./modules/podman
             ./modules/email
-            ./modules/claude
             ./modules/homelab
 
             # Disko

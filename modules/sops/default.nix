@@ -54,7 +54,6 @@ in
       "spotify/client_id" = {};
       "spotify/client_secret" = {};
       "mealie/token" = {};
-      "claude-code/oauth_token" = {};
       samba_password = {};
       "ssh/signing_private_key" = {
         path = "/home/luke/.ssh/id_ed25519";
@@ -97,12 +96,6 @@ in
         WIREGUARD_PRIVATE_KEY=${config.sops.placeholder."wireguard/private_key"}
         WIREGUARD_ADDRESSES=${config.sops.placeholder."wireguard/addresses"}
       '';
-      "claude-code-env" = {
-        owner = "luke";
-        content = ''
-          CLAUDE_CODE_OAUTH_TOKEN=${config.sops.placeholder."claude-code/oauth_token"}
-        '';
-      };
     };
   };
 
