@@ -2,6 +2,7 @@
 {
   home.packages = [
     inputs.nixpkgs-unstable.legacyPackages.${pkgs.stdenv.hostPlatform.system}.opencode
+    inputs.nixpkgs-unstable.legacyPackages.${pkgs.stdenv.hostPlatform.system}.codex
   ];
 
   xdg.configFile."opencode/opencode.json".text = builtins.toJSON {
