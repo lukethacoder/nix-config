@@ -1,6 +1,6 @@
 { config, pkgs, vars, ... }:
 let
-  VERSION = "0.64.2";
+  VERSION = "0.66.0";
   sharedEnv = {
     ND_SCANSCHEDULE = "1h";
     ND_LOGLEVEL = "info";
@@ -23,7 +23,7 @@ let
   '';
 in {
   homelab.services.navidrome = {
-    image = "deluan/navidrome:${VERSION}";
+    image = "navidrome/navidrome:${VERSION}";
     subdomain = "navidrome";
     port = 4533;
     publishPorts = [ "4533:4533" ];
@@ -67,7 +67,7 @@ in {
   # Separate instance purely for DJ Mixes
   # TODO: multi libraries are now supported - migrate when possible
   homelab.services.navidrome_mixes = {
-    image = "deluan/navidrome:${VERSION}";
+    image = "navidrome/navidrome:${VERSION}";
     subdomain = "mixes";
     port = 4533;
     publishPorts = [ "4534:4533" ];
